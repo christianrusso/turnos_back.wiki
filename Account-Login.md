@@ -7,8 +7,6 @@ Login de clinicas y clientes
 /Api/Account/Login
 
 * **Method:**
-  
-  <_The request type_>
 
   `POST` 
   
