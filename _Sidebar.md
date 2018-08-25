@@ -67,39 +67,39 @@
 * [GetByFilter](https://github.com/christianrusso/turnos_back/wiki/MedicalInsurance-GetByFilter)
 
 **MedicalPlan**
-* [AddAll](https://github.com/nim-lang/Nim#compiling)
-* [Add](https://github.com/nim-lang/Nim#compiling)
-* [Remove](https://github.com/nim-lang/Nim#compiling)
-* [GetAllOfInsuranceForSelect](https://github.com/nim-lang/Nim#compiling)
+* [AddAll](https://github.com/christianrusso/turnos_back/wiki/MedicalPlan-AddAll)
+* [Add](https://github.com/christianrusso/turnos_back/wiki/MedicalPlan-Add)
+* [Remove](https://github.com/christianrusso/turnos_back/wiki/MedicalPlan-Remove)
+* [GetAllOfInsuranceForSelect](https://github.com/christianrusso/turnos_back/wiki/MedicalPlan-GetAllOfInsuranceForSelect)
 
 **Patient**
-* [Add](https://github.com/nim-lang/Nim#compiling)
-* [AddForNonClient](https://github.com/nim-lang/Nim#compiling)
-* [GetAll](https://github.com/nim-lang/Nim#compiling)
-* [Remove](https://github.com/nim-lang/Nim#compiling)
-* [Edit](https://github.com/nim-lang/Nim#compiling)
-* [GetByFilter](https://github.com/nim-lang/Nim#compiling)
+* [Add](https://github.com/christianrusso/turnos_back/wiki/Patient-Add)
+* [AddForNonClient](https://github.com/christianrusso/turnos_back/wiki/Patient-AddForNonClient)
+* [GetAll](https://github.com/christianrusso/turnos_back/wiki/Patient-GetAll)
+* [Remove](https://github.com/christianrusso/turnos_back/wiki/Patient-Remove)
+* [Edit](https://github.com/christianrusso/turnos_back/wiki/Patient-Edit)
+* [GetByFilter](https://github.com/christianrusso/turnos_back/wiki/Patient-GetByFilter)
 
 **Populate**
-* [Populate](https://github.com/nim-lang/Nim#compiling)
+* [Populate](https://github.com/christianrusso/turnos_back/wiki/Populate-Populate)
 
 **Rating**
-* [GetAllUserComments](https://github.com/nim-lang/Nim#compiling)
-* [GetAllUserScores](https://github.com/nim-lang/Nim#compiling)
-* [GetUserRating](https://github.com/nim-lang/Nim#compiling)
+* [GetAllUserComments](https://github.com/christianrusso/turnos_back/wiki/Rating-GetAllUserComments)
+* [GetAllUserScores](https://github.com/christianrusso/turnos_back/wiki/Rating-GetAllUserScores)
+* [GetUserRating](https://github.com/christianrusso/turnos_back/wiki/Rating-GetUserRating)
 
 **Specialty**
-* [Add](https://github.com/nim-lang/Nim#compiling)
-* [GetAll](https://github.com/nim-lang/Nim#compiling)
-* [GetAllForSelect](https://github.com/nim-lang/Nim#compiling)
-* [GetByLetter](https://github.com/nim-lang/Nim#compiling)
-* [GetByFilter](https://github.com/nim-lang/Nim#compiling)
-* [Remove](https://github.com/nim-lang/Nim#compiling)
+* [Add](https://github.com/christianrusso/turnos_back/wiki/Specialty-Add)
+* [GetAll](https://github.com/christianrusso/turnos_back/wiki/Specialty-GetAll)
+* [GetAllForSelect](https://github.com/christianrusso/turnos_back/wiki/Specialty-GetAllForSelect)
+* [GetByLetter](https://github.com/christianrusso/turnos_back/wiki/Specialty-GetByLetter)
+* [GetByFilter](https://github.com/christianrusso/turnos_back/wiki/Specialty-GetByFilter)
+* [Remove](https://github.com/christianrusso/turnos_back/wiki/Specialty-Remove)
 
 **Subspecialty**
-* [Add](https://github.com/nim-lang/Nim#compiling)
-* [GetAll](https://github.com/nim-lang/Nim#compiling)
-* [GetAllOfSpecialty](https://github.com/nim-lang/Nim#compiling)
-* [GetAllOfSpecialtyForSelect](https://github.com/nim-lang/Nim#compiling)
-* [Remove](https://github.com/nim-lang/Nim#compiling)
-* [Edit](https://github.com/nim-lang/Nim#compiling)
+* [Add](https://github.com/christianrusso/turnos_back/wiki/Subspecialty-Add)
+* [GetAll](https://github.com/christianrusso/turnos_back/wiki/Subspecialty-GetAll)
+* [GetAllOfSpecialty](https://github.com/christianrusso/turnos_back/wiki/Subspecialty-GetAllOfSpecialty)
+* [GetAllOfSpecialtyForSelect](https://github.com/christianrusso/turnos_back/wiki/Subspecialty-GetAllOfSpecialtyForSelect)
+* [Remove](https://github.com/christianrusso/turnos_back/wiki/Subspecialty-Remove)
+* [Edit](https://github.com/christianrusso/turnos_back/wiki/Subspecialty-Edit)
