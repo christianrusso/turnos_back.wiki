@@ -21,7 +21,7 @@ Login de clinicas y clientes
 
    **Required:**
  
-   `Email=[string]`
+   `Email=[string]`<br />
    `Password=[string]`
 
 
