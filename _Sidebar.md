@@ -3,29 +3,24 @@
 
 **Roles**
 * [CreateRoles](https://github.com/christianrusso/turnos_back/wiki/CreateRoles)  
-* [Docs](http://nim-lang.org/documentation.html)
-* [Curated Resources](https://github.com/VPashkov/awesome-nim)
-* [[Editor Support]]
-* [[Unofficial FAQ]]
-* [[Nim for C programmers]]
-* [[Nim for Python programmers]]
 
-**Developing**
-* [Build](https://github.com/nim-lang/Nim#compiling)  
-* [Contribute](https://github.com/nim-lang/Nim#contribute)  
-* [Tips & Tools](Development-tips)  
-* [[Code style|Style Guide for Nim Code]]
-* [[Creating a release]]
-* [[Compiler module reference]]
-* [[Consts defined by the compiler]]
-* [[Debugging the compiler]]
-* [Travis CI/Circle CI/App Veyor](https://github.com/nim-lang/Nim/wiki/BuildServices)
-* [[GitLab CI setup]]
+**Account**
+* [Login](https://github.com/nim-lang/Nim#compiling)  
+* [Register](https://github.com/nim-lang/Nim#compiling)
+* [Remove](https://github.com/nim-lang/Nim#compiling)
+* [Edit](https://github.com/nim-lang/Nim#compiling)
+* [Logout](https://github.com/nim-lang/Nim#compiling)
 
-**Misc**
-* [[Companies using Nim]]
-* [[Feature suggestions]]
-* [[Common Criticisms]]
-* [[Tips and Tricks]]
-* [[Community Projects]]
-* [[IRC guidelines]]
+**Appointment**
+* [GetAllAvailablesFromDay](https://github.com/nim-lang/Nim#compiling)
+* [GetAllAvailablesForDay](https://github.com/nim-lang/Nim#compiling)
+* [RequestAppointmentForNonClient](https://github.com/nim-lang/Nim#compiling)
+* [RequestAppointmentForClient](https://github.com/nim-lang/Nim#compiling)
+* [RequestAppointmentForPatient](https://github.com/nim-lang/Nim#compiling)
+* [CancelAppointmentByClinic](https://github.com/nim-lang/Nim#compiling)
+* [CompleteAppointmentByClinic](https://github.com/nim-lang/Nim#compiling)
+* [CancelAppointment](https://github.com/nim-lang/Nim#compiling)
+* [CompleteAppointment](https://github.com/nim-lang/Nim#compiling)
+* [GetRequestedAppointmentsByFilter](https://github.com/nim-lang/Nim#compiling)
+* [GetWeek](https://github.com/nim-lang/Nim#compiling)
+* [GetAvailableAppointmentsPerDay](https://github.com/nim-lang/Nim#compiling)
