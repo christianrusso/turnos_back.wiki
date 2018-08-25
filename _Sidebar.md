@@ -1,1 +1,31 @@
-dasd
+**Intro**
+
+
+**Roles**
+* [CreateRoles](https://github.com/christianrusso/turnos_back/wiki/CreateRoles)  
+* [Docs](http://nim-lang.org/documentation.html)
+* [Curated Resources](https://github.com/VPashkov/awesome-nim)
+* [[Editor Support]]
+* [[Unofficial FAQ]]
+* [[Nim for C programmers]]
+* [[Nim for Python programmers]]
+
+**Developing**
+* [Build](https://github.com/nim-lang/Nim#compiling)  
+* [Contribute](https://github.com/nim-lang/Nim#contribute)  
+* [Tips & Tools](Development-tips)  
+* [[Code style|Style Guide for Nim Code]]
+* [[Creating a release]]
+* [[Compiler module reference]]
+* [[Consts defined by the compiler]]
+* [[Debugging the compiler]]
+* [Travis CI/Circle CI/App Veyor](https://github.com/nim-lang/Nim/wiki/BuildServices)
+* [[GitLab CI setup]]
+
+**Misc**
+* [[Companies using Nim]]
+* [[Feature suggestions]]
+* [[Common Criticisms]]
+* [[Tips and Tricks]]
+* [[Community Projects]]
+* [[IRC guidelines]]
