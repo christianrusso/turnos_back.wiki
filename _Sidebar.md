@@ -52,7 +52,6 @@
 * [Disable](https://github.com/nim-lang/Nim#compiling)
 * [Enable](https://github.com/nim-lang/Nim#compiling)
 * [Vacation](https://github.com/nim-lang/Nim#compiling)
-* [ValidateDoctorData](https://github.com/nim-lang/Nim#compiling)
 
 
 **Employee**
