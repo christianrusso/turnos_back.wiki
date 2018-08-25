@@ -1,1 +1,1 @@
-3ed
+Idem Appointment GetAllAvailablesFromDay pero te devuelve los de ese solo dia.
