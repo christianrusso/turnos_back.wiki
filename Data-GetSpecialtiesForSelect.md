@@ -27,65 +27,296 @@ nada
 * **Sample Call:**
 
 ```json
-[
-  {
-    "clinicId": 1,
-    "name": "Clinica 1",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    "city": "Villa Bosch",
-    "address": "Jose Maria Bosch 951",
-    "latitude": -34.5883457,
-    "longitude": -58.5732785,
-    "distanceToUser": 0,
-    "specialties": [
-      "Kinesiologia",
-      "Oftalmologia",
-      "Farmacología",
-      "ONCOLOGIA"
-    ],
-    "subspecialties": [
-      "Subespecialidad 1",
-      "Subespecialidad 2",
-      "Subespecialidad 3",
-      "Subespecialidad 4",
-      "Subespecialidad 5",
-      "Subespecialidad 6"
-    ],
-    "medicalInsurances": [
-      "OSDE",
-      "Galeno",
-      "Swiss Medical"
-    ],
-    "medicalPlans": [
-      "OSDE 210",
-      "OSDE 310",
-      "OSDE 410",
-      "Galeno XL",
-      "SM 10",
-      "SM 20",
-      "MEDI A",
-      "MEDI B",
-      "MEDI C"
-    ],
-    "score": 3.5,
-    "scoreQuantity": 2,
-    "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAAAoBAMAAACMbPD7AAAAG1BMVEXMzMyWlpbFxcWjo6OqqqqxsbGcnJy+vr63t7eN+fR5AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAApElEQVQ4je2QsQrCQBBEJ5fLpt2AHxCJWCc2WkZFsTwx9kcQ0ypK6lR+t3eInWw6q3vVLrwdlgECgcAvVFXqy3dm7GvR1ubczMxnjjnZ7ESbclqmJZK6B54c3x6iHYGsslBdByyYMBft2BwZDLxcvuHIXUuoatu6bEwHFGDK5ewUhf8bJ4t7lhUjf9Nw8J2oduWW0U7Sq9ETX2Tvbaxr0Q4E/s8bo1sUV4qjWrAAAAAASUVORK5CYII=",
-    "ratings": [
-      {
-        "user": "clinica1@asd.com",
-        "score": 4,
-        "comment": "asda",
-        "dateTime": "0001-01-01T00:00:00"
-      },
-      {
-        "user": "clinica1@asd.com",
-        "score": 3,
-        "comment": "CAPO TOTAL",
-        "dateTime": "0001-01-01T00:00:00"
-      }
-    ],
-    "openCloseHours": []
-  }
-]
+nada
 ```
  
+* **Sample Return:**
+
+```json
+[
+    {
+        "id": "1",
+        "text": "Kinesiologia"
+    },
+    {
+        "id": "2",
+        "text": "Oftalmologia"
+    },
+    {
+        "id": "3",
+        "text": "Farmacología"
+    },
+    {
+        "id": "4",
+        "text": "Traumatología"
+    },
+    {
+        "id": "5",
+        "text": "Especialidad 1"
+    },
+    {
+        "id": "6",
+        "text": "Especialidad 2"
+    },
+    {
+        "id": "7",
+        "text": "Especialidad 3"
+    },
+    {
+        "id": "8",
+        "text": "Especialidad 4"
+    },
+    {
+        "id": "9",
+        "text": "Especialidad 5"
+    },
+    {
+        "id": "11",
+        "text": "CLINICA MEDICA"
+    },
+    {
+        "id": "12",
+        "text": "MEDICINA GENERAL y/o MEDICINA DE FAMILIA"
+    },
+    {
+        "id": "13",
+        "text": "ALERGIA E INMUNOLOGIA"
+    },
+    {
+        "id": "14",
+        "text": "CARDIOLOGIA"
+    },
+    {
+        "id": "15",
+        "text": "ANGIOLOGIA GENERAL Y HEMODINAMIA"
+    },
+    {
+        "id": "16",
+        "text": "DERMATOLOGIA"
+    },
+    {
+        "id": "17",
+        "text": "ENDOCRINOLOGIA"
+    },
+    {
+        "id": "18",
+        "text": "FARMACOLOGIA CLINICA"
+    },
+    {
+        "id": "19",
+        "text": "FISIATRIA (MEDICINA FISICA Y REHABILITACION)"
+    },
+    {
+        "id": "20",
+        "text": "GASTROENTEROLOGIA"
+    },
+    {
+        "id": "21",
+        "text": "GENETICA MEDICA"
+    },
+    {
+        "id": "22",
+        "text": "GERIATRIA"
+    },
+    {
+        "id": "23",
+        "text": "HEMATOLOGIA"
+    },
+    {
+        "id": "24",
+        "text": "INFECTOLOGIA"
+    },
+    {
+        "id": "25",
+        "text": "NEFROLOGIA"
+    },
+    {
+        "id": "26",
+        "text": "NEUMONOLOGIA"
+    },
+    {
+        "id": "27",
+        "text": "NEUROLOGIA"
+    },
+    {
+        "id": "28",
+        "text": "NUTRICION"
+    },
+    {
+        "id": "29",
+        "text": "ONCOLOGIA"
+    },
+    {
+        "id": "30",
+        "text": "REUMATOLOGIA"
+    },
+    {
+        "id": "31",
+        "text": "TERAPIA INTENSIVA"
+    },
+    {
+        "id": "32",
+        "text": "CIRUGIA GENERAL"
+    },
+    {
+        "id": "33",
+        "text": "CIRUGIA CARDIOVASCULAR"
+    },
+    {
+        "id": "34",
+        "text": "CIRUGIA DE CABEZA Y CUELLO"
+    },
+    {
+        "id": "35",
+        "text": "CIRUGIA DE TORAX (CIRUGIA TORACICA)"
+    },
+    {
+        "id": "36",
+        "text": "CIRUGIA INFANTIL (CIRUGIA PEDIATRICA)"
+    },
+    {
+        "id": "37",
+        "text": "CIRUGIA PLASTICA Y REPARADORA"
+    },
+    {
+        "id": "38",
+        "text": "CIRUGIA VASCULAR PERIFERICA"
+    },
+    {
+        "id": "39",
+        "text": "COLOPROCTOLOGIA"
+    },
+    {
+        "id": "40",
+        "text": "GINECOLOGIA"
+    },
+    {
+        "id": "41",
+        "text": "NEUROCIRUGIA"
+    },
+    {
+        "id": "42",
+        "text": "OBSTETRICIA"
+    },
+    {
+        "id": "43",
+        "text": "OFTALMOLOGIA"
+    },
+    {
+        "id": "44",
+        "text": "ORTOPEDIA Y TRAUMATOLOGIA"
+    },
+    {
+        "id": "45",
+        "text": "OTORRINOLARINGOLOGIA"
+    },
+    {
+        "id": "46",
+        "text": "TOCOGINECOLOGIA"
+    },
+    {
+        "id": "47",
+        "text": "UROLOGIA"
+    },
+    {
+        "id": "48",
+        "text": "PEDIATRIA"
+    },
+    {
+        "id": "49",
+        "text": "CARDIOLOGO INFANTIL."
+    },
+    {
+        "id": "50",
+        "text": "ENDOCRINOLOGO INFANTIL."
+    },
+    {
+        "id": "51",
+        "text": "GASTROENTEROLOGO INFANTIL."
+    },
+    {
+        "id": "52",
+        "text": "HEMATOLOGO INFANTIL."
+    },
+    {
+        "id": "53",
+        "text": "INFECTOLOGO INFANTIL"
+    },
+    {
+        "id": "54",
+        "text": "NEFROLOGO INFANTIL"
+    },
+    {
+        "id": "55",
+        "text": "NEONATOLOGIA "
+    },
+    {
+        "id": "56",
+        "text": "NEUMONOLOGO INFANTIL."
+    },
+    {
+        "id": "57",
+        "text": "NEUROLOGO INFANTIL."
+    },
+    {
+        "id": "58",
+        "text": "ONCOLOGO INFANTIL."
+    },
+    {
+        "id": "59",
+        "text": "REUMATOLOGO INFANTIL."
+    },
+    {
+        "id": "60",
+        "text": "TERAPISTA INTENSIVO INFANTIL"
+    },
+    {
+        "id": "61",
+        "text": "PSIQUIATRIA"
+    },
+    {
+        "id": "62",
+        "text": "PSIQUIATRIA INFANTO JUVENIL"
+    },
+    {
+        "id": "63",
+        "text": "ANATOMIA PATOLOGICA"
+    },
+    {
+        "id": "64",
+        "text": "ANESTESIOLOGIA"
+    },
+    {
+        "id": "65",
+        "text": "DIAGNOSTICO POR IMAGENES"
+    },
+    {
+        "id": "66",
+        "text": "HEMOTERAPIA E INMUNOHEMATOLOGIA"
+    },
+    {
+        "id": "67",
+        "text": "MEDICINA DEL DEPORTE"
+    },
+    {
+        "id": "68",
+        "text": "MEDICINA DEL TRABAJO"
+    },
+    {
+        "id": "69",
+        "text": "MEDICINA LEGAL"
+    },
+    {
+        "id": "70",
+        "text": "MEDICINA NUCLEAR"
+    },
+    {
+        "id": "71",
+        "text": "RADIOTERAPIA O TERAPIA RADIANTE"
+    },
+    {
+        "id": "72",
+        "text": "TOXICOLOGIA"
+    }
+]
+```
