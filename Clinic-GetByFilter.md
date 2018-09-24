@@ -32,7 +32,53 @@ nada
    `ScoreQuantity= cantidad de comentarios/puntajes dados` <br />
    `AvailableAppointmentDate= el dia que tiene turno disponbile` <br />
 
+
+
 * **Sample Call:**
+
+```json
+{
+	"Location": {
+		"Latitude": -34.5873598,
+		"Longitude": -58.5852697,
+		"RadiusInMeters": 100000,
+	},
+	"Cities": ["Villa Bosch", "Moron"],
+	"Specialties": ["Proctologo"],
+	"Subspecialties": [],
+	"MedicalInsurances": ["Galeno"]
+}
+
+{
+	"Location": {
+	"Latitude": -34.5873598,
+	"Longitude": -58.5852697,
+	"RadiusInMeters": 100000,
+	},
+  "Cities": [
+    "5",
+    "3"
+  ],
+  "Specialties": [
+    "2"
+  ],
+  "Subspecialties": [
+    "5"
+  ],
+  "MedicalInsurances": [
+    "1"
+  ],
+  "medicalPlans": [],
+  "Score": "",
+  "ScoreQuantity": "",
+  "AvailableAppointmentDate": ""
+}
+```
+
+
+
+
+* **Sample Result:**
 
 ```json
 [
