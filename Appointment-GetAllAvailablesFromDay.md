@@ -1,6 +1,6 @@
 **Appointment GetAllAvailablesFromDay**
 ----
-  Devuelve todos los turnos disponbiles de un dia y doctor dado
+  Devuelve todos los turnos disponbiles DESDE un dia y doctor dado, y una clinica dada
 
 * **URL**
 
