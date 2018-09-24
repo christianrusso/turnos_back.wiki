@@ -22,14 +22,24 @@ Devuelve TODAS las subespcialidades disponbiles dada una especialidad.
    `Id=[int]`<br />
 
 
-* **Success Response:**
-  
+* **Sample Call:**
+
+```json
+{
+	"Id": 1
+}
+```
 
 
-  * **Code:** 200 OK<br />
-    **Content:** `{ token : eyJhbGciOiJIUzI1NiIsI...., logo: data:image/png;base64,iVB..... }`
- 
-* **Error Response:**
-
-  * **Code:** 500 Internal Server Error <br />
-    **Content:** `Nombre de usuario o contraseña invalidos.`
+```json
+[
+    {
+        "id": "1",
+        "text": "Subespecialidad 1"
+    },
+    {
+        "id": "2",
+        "text": "Subespecialidad 2"
+    }
+]
+```
